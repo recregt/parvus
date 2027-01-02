@@ -2,7 +2,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at https://mozilla.org/MPL/2.0/.
 
-FROM registry.fedoraproject.org/fedora:46@sha256:fe07221648d8016255ff68e4c59b138d988ab3517a4ae552e799b2fb47e98175
+FROM registry.fedoraproject.org/fedora:46@sha256:b3a8fa88d95bc49e1d8752411d5e2f62743fd2c07ae70478936b51b3a88a4f88
 
 RUN dnf install -y -q systemd curl shadow-utils \
     && dnf clean all
